@@ -1,0 +1,15 @@
+What is MNIST?
+👉 Full form: Modified National Institute of Standards and Technology database.
+It is a large collection of handwritten digits (0–9) that is widely used for training and testing image processing systems, especially for tasks like digit 
+recognition.
+Think of MNIST like a practice exam — it’s not too hard, but if your algorithm can’t do well on MNIST, it probably won’t do well on more complex real-world tasks.
+
+set of 70,000 small images of digits handwritten by high school student and employees off the US Census Bureau.
+All images are labelled with respective digit they represent.
+MNIST is the hello world of ML.
+they are 70,000 images, and each image has 784 features.
+Each image is 28*28 pixels, and ech feature simply representone pixel's intensity, form 0(white) to 255(black).
+
+AGENDA :
+We will first fetch the data and then split into train and test systems
+After that we will apply few ML algo to detect a given digits
